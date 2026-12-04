@@ -70,6 +70,19 @@ pie showData
 
 The chart counts lines of code (blank lines and comments excluded) in `Novaload.py`, `Novaload.iss` and `build.py`, compared with version 2.0.0. A line counts as new even if it was only slightly changed, and the chart doesn't show the design work, testing or two years of earlier development.
 
-## Built with
+## Credits
 
-[yt-dlp](https://github.com/yt-dlp/yt-dlp) · [FFmpeg](https://ffmpeg.org) · [Deno](https://deno.com) · [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter) · [Mutagen](https://github.com/quodlibet/mutagen)
+Novaload stands on the shoulders of these great open-source projects:
+
+| Project | What Novaload uses it for | License |
+|---|---|---|
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Downloading from YouTube and reading video info | Unlicense |
+| [FFmpeg](https://ffmpeg.org) ([Gyan.dev builds](https://www.gyan.dev/ffmpeg/builds/)) | Converting audio, merging video and cropping cover art | GPL / LGPL |
+| [Deno](https://deno.com) | JavaScript runtime that yt-dlp needs for YouTube | MIT |
+| [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter) | The modern user interface | MIT |
+| [Mutagen](https://github.com/quodlibet/mutagen) | Writing tags and cover art into music files | GPL-2.0-or-later |
+| [PyInstaller](https://pyinstaller.org) | Turning the Python code into a Windows app | GPL-2.0 with bootloader exception |
+| [Inno Setup](https://jrsoftware.org/isinfo.php) | Building the installer | Inno Setup License |
+| [Python](https://www.python.org) | The language Novaload is written in | PSF License |
+
+yt-dlp, FFmpeg and Deno are not included in the installer. Novaload downloads them from their official sources on first launch.
