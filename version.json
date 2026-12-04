@@ -1,0 +1,5 @@
+{
+  "version": "2.1.0",
+  "url": "https://github.com/TheFremaso/Novaload/releases/latest",
+  "notes": "Novaload 2.1.0\n- Correct music info from YouTube and YouTube Music\n- Square cover art for Jellyfin, plus cover.jpg per album\n- Download whole albums and playlists\n- New look, window sizes itself to your screen\n- yt-dlp updates itself automatically"
+}
