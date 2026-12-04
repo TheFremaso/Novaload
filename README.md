@@ -2,6 +2,8 @@
 
 A Windows app that downloads songs, albums and videos from YouTube and saves them with proper tags and cover art, ready for a music server like Jellyfin.
 
+> Only download content you have the right to download. See [Responsible use](#responsible-use).
+
 ## Features
 
 - **Correct music info.** Title, artists, album, album artist, track number and year come from YouTube Music when available, or are cleaned up from the video title ("Artist - Song (Official Video)" becomes artist *Artist*, title *Song*).
@@ -40,9 +42,16 @@ To run without building: `python Novaload.py`.
 3. Create a GitHub release and attach `Output\Novaload-Setup-x.y.z.exe`.
 4. Update `version.json` in this repo. Running copies of Novaload check it at startup and offer the update.
 
-## Please note
+## Responsible use
 
-Only download content you have the right to download. YouTube's Terms of Service restrict downloading, and you are responsible for how you use this tool.
+Novaload is meant for content you have the right to download, for example:
+
+- videos and music you made and uploaded yourself
+- content the creator has published under a Creative Commons or other free license
+- public-domain material
+- content the copyright owner has given you permission to download
+
+**Novaload does not support or encourage downloading copyrighted material without permission.** Downloading from YouTube may also be restricted by [YouTube's Terms of Service](https://www.youtube.com/t/terms). You are responsible for how you use this tool and for following the laws where you live.
 
 ## Built with
 
