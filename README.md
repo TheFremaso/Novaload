@@ -4,6 +4,8 @@ A Windows app that downloads songs, albums and videos from YouTube and saves the
 
 > Only download content you have the right to download. See [Responsible use](#responsible-use).
 
+<p align="center"><img src="screenshot.png" width="700" alt="Novaload"></p>
+
 ## Features
 
 - **Correct music info.** Title, artists, album, album artist, track number and year come from YouTube Music when available, or are cleaned up from the video title ("Artist - Song (Official Video)" becomes artist *Artist*, title *Song*).
