@@ -1,0 +1,17 @@
+# Build output
+build/
+dist/
+Output/
+*.spec
+version_info.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# Big binaries: the app downloads these itself
+*.exe
+*.zip
+
+# Old versions kept locally
+Novaload-v*.py
