@@ -62,7 +62,7 @@ pie showData
     "Written with Claude for 2.1.0" : 1751
 ```
 
-The chart counts lines of code (blank lines and comments excluded) in `Novaload.py`, `Novaload.iss` and `build.py`, compared with version 2.0.0. A line counts as new even if it was only slightly changed, and the chart doesn't show the design work, testing or two years of earlier development.
+The chart counts lines of code (blank lines and comments excluded) in `Novaload.py`, `Novaload.iss` and `build.py`, compared with version own code from 2.0.0. A line counts as new even if it was only slightly changed, and the chart doesn't show the design work, testing or two years of earlier development.
 
 ## Credits
 
