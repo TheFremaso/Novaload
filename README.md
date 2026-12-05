@@ -2,6 +2,8 @@
 
 A Windows app that downloads songs, albums and videos from YouTube and saves them with proper tags and cover art, ready for a music server like Jellyfin.
 
+Novaload is free and always will be. No ads, no accounts, no paid version.
+
 > Only download content you have the right to download. See [Responsible use](#responsible-use).
 
 <p align="center"><img src="screenshot.png" width="700" alt="Novaload"></p>
