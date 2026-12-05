@@ -5,7 +5,6 @@ A Windows app that downloads songs, albums and videos from YouTube and saves the
 > Only download content you have the right to download. See [Responsible use](#responsible-use).
 
 <p align="center"><img src="screenshot.png" width="700" alt="Novaload"></p>
-<sub>Screenshot: "Phoenix" by Netrum & Halvorsen, music provided by NoCopyrightSounds (NCS).</sub>
 
 ## Features
 
@@ -38,13 +37,6 @@ Then open `build.py` in Thonny and press F5 (or run `python build.py`). It build
 
 To run without building: `python Novaload.py`.
 
-## Releasing a new version
-
-1. Change `APP_VERSION` in `Novaload.py`.
-2. Run `build.py`.
-3. Create a GitHub release and attach `Output\Novaload-Setup-x.y.z.exe`.
-4. Update `version.json` in this repo. Running copies of Novaload check it at startup and offer the update.
-
 ## Responsible use
 
 Novaload is meant for content you have the right to download, for example:
@@ -60,7 +52,7 @@ Novaload is meant for content you have the right to download, for example:
 
 Novaload is my own project, which I've worked on for about two years: the idea, the original app, the registry and the overall design are mine.
 
-For version 2.1.0 I used Claude (an AI assistant by Anthropic) as a coding partner. It wrote much of the code for the music metadata, cover art and album downloads, the redesigned interface, automatic window sizing, tool updates, the installer script, the build script and this README, based on my requests and feedback.
+For version 2.1.0 I used Claude (an AI assistant by Anthropic) as a coding partner. It wrote much of the code for the music metadata, cover art and album downloads, the redesigned interface, automatic window sizing, tool updates, the installer script, the build script and this README, based on my requests and feedback. I reviewed and tested the changes and decided what went into the release.
 
 ```mermaid
 %%{init: {"theme": "base", "themeVariables": {"pie1": "#3FB5A8", "pie2": "#E5484D", "pieOpacity": "1", "pieStrokeColor": "#0B1211", "pieStrokeWidth": "2px", "pieOuterStrokeWidth": "0px", "pieSectionTextColor": "#FFFFFF", "pieSectionTextSize": "16px", "pieTitleTextColor": "#62807C", "pieTitleTextSize": "20px", "pieLegendTextColor": "#62807C", "pieLegendTextSize": "15px"}}}%%
