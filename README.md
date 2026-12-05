@@ -5,6 +5,7 @@ A Windows app that downloads songs, albums and videos from YouTube and saves the
 > Only download content you have the right to download. See [Responsible use](#responsible-use).
 
 <p align="center"><img src="screenshot.png" width="700" alt="Novaload"></p>
+<sub>Screenshot: "Phoenix" by Netrum & Halvorsen, music provided by NoCopyrightSounds (NCS).</sub>
 
 ## Features
 
